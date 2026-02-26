@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo local storage test</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header class="bg-primary text-light text-center p-2 mb-3">
+        <h2><strong><u>Todo Local storage</u></strong></h2>
+    </header>
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <form id="todoForm">
+                            <div class="form-group">
+                                <label for="todoItem">TodoItem</label>
+                                <input type="text" id="todoItem" class="form-control" required>
+                            </div>
+                            <button type="submit" id="submitbtn" class="btn btn-block">Add</button>
+                            <button type="button" id="updatebtn" class="btn btn-block d-none">Update</button>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body" id="todoContainer">
+                        <ul class="list-group">
+                            <li class="list-group-item d-flex justify-content-between"><strong>css</strong></li>
+                            <div>
+
+                                <i class="fa-solid fa-pen-to-square fa-2x text-primary" role="button"></i>
+                                <i class="fa-solid fa-trash fa-2x text-danger" role="button"></i>
+                            </div>
+
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between"><strong>html</strong></li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
